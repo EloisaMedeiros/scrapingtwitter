@@ -24,7 +24,7 @@ Após o pré-processamento inicial, o restante da limpeza foi concluído no Powe
 
 # Tecnologias Utilizadas
 - Python
-- NTTK
+- NTLK
 - Power BI
 - Power Query
 - Kaggle (fonte dos dados)
